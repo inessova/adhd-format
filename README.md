@@ -17,12 +17,12 @@ A Claude skill that shapes replies so they are easy to scan and keep, for anyone
 
 ## Install
 
-1. Put `SKILL.md` and the `references` folder in a folder named `adhd-format`, then zip that folder so the folder itself is at the top of the ZIP.
+1. Zip the `adhd-format` folder so the folder itself is at the top of the ZIP.
 2. In Claude, go to Customize > Skills and upload the ZIP.
 
 ## What the research supports
 
-See `references/research.md`. It does not use bionic reading or learning-style matching, because the studies found no benefit.
+See `adhd-format/references/research.md`. It does not use bionic reading or learning-style matching, because the studies found no benefit.
 
 ## Credit
 
